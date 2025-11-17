@@ -1,0 +1,42 @@
+<svg width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="roof" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff612d" />
+      <stop offset="100%" stop-color="#ff2e4c" />
+    </linearGradient>
+    <linearGradient id="dmFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a7bff" />
+      <stop offset="100%" stop-color="#0054c6" />
+    </linearGradient>
+    <linearGradient id="tagline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#19d36b" />
+      <stop offset="100%" stop-color="#10a24d" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="32" fill="#020202" />
+  <g transform="translate(30 36)">
+    <path d="M0 70 L90 0 L180 70" fill="none" stroke="url(#roof)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M25 80 L25 30" stroke="#dfe5ff" stroke-width="12" stroke-linecap="round" />
+    <path d="M155 80 L155 30" stroke="#dfe5ff" stroke-width="12" stroke-linecap="round" />
+    <g transform="translate(50 45)">
+      <rect x="0" y="0" width="18" height="54" rx="5" fill="#ff8c38" />
+      <path d="M9 0 L9 -16" stroke="#ff8c38" stroke-width="10" stroke-linecap="round" />
+    </g>
+    <g transform="translate(86 45)">
+      <rect x="0" y="0" width="18" height="54" rx="5" fill="#1db954" />
+      <path d="M9 0 L9 -14" stroke="#1db954" stroke-width="8" stroke-linecap="round" />
+    </g>
+    <path d="M15 140 C15 110 40 90 70 90 L110 90 C140 90 165 65 165 35" stroke="none" fill="url(#dmFill)" opacity="0.14" />
+    <path d="M20 148 C20 120 45 100 74 100 H105 C128 100 137 92 146 78" stroke="none" fill="#ffffff" opacity="0.08" />
+  </g>
+  <g transform="translate(25 150)">
+    <path d="M30 50 C30 20 55 0 85 0 H105 C125 0 135 6 148 22 L172 0 H195 V78 H158 C140 78 128 74 116 60 L94 34 C90 29 86 28 79 28 H72 V78 H30Z" fill="url(#dmFill)" />
+    <path d="M120 78 H160 C170 78 178 70 178 60 V42 L205 18 C214 10 228 10 237 18" stroke="#00a8ff" stroke-width="6" stroke-linecap="round" opacity="0.35" />
+  </g>
+  <text x="120" y="198" text-anchor="middle" fill="#ff5232" font-family="'Poppins', 'Inter', sans-serif" font-size="22" font-weight="600" letter-spacing="0.08em">
+    ELECTRICAL &amp; PLUMBING
+  </text>
+  <text x="120" y="220" text-anchor="middle" fill="url(#tagline)" font-family="'Poppins', 'Inter', sans-serif" font-size="16" font-weight="600" letter-spacing="0.2em">
+    SMART WORK
+  </text>
+</svg>
